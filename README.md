@@ -63,8 +63,7 @@ MechTrak server    <-- sessions (HTTPS) ---------->  Plugin
 |---|---|
 | F7 | Flip the last attempt between goal and miss |
 | F8 / F9 | Previous / next shot |
-
-Type `stats_show` in the BakkesMod console (F6) to print your stats. Every command and setting is listed in [docs/commands.md](docs/commands.md).
+Every command and setting is listed in [docs/commands.md](docs/commands.md).
 
 ## Source layout
 
@@ -94,7 +93,6 @@ Each build raises the build number in `version.h` and **replaces the plugin inst
 ## Limitations
 
 - Attempts are only counted during a session started from the launcher, in custom training or the aim drill.
-- On the first attempt of a session, a goal can occasionally be recorded without its attempt.
 - While loaded, the plugin keeps BakkesMod's own auto shuffle off, because it would break In order plans.
 - There are no automated tests. Changes are tested by hand in the game.
 
