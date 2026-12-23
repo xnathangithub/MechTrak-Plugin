@@ -1,0 +1,57 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docview
+*.aps
+*.VC.db
+*.VC.opendb
+*.opendb
+*.db-shm
+*.db-wal
+.vscode/
+
+# Build output (the solution builds into build/ and plugins/)
+build/
+plugins/
+x64/
+Debug/
+Release/
+ipch/
+
+# Compiled artifacts
+*.dll
+*.pdb
+*.obj
+*.lib
+*.exp
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.log
+
+# BakkesMod SDK (set up locally, not tracked)
+BakkesModSDK/
+bakkesmodsdk/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Old copies kept while refactoring
+backup-*/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code files (local only, never uploaded)
+.claude/
+CLAUDE.md
